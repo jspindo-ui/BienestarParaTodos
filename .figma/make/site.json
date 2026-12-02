@@ -1,0 +1,11 @@
+{
+  "title": "Bienestar para todos",
+  "description": "Promueve hábitos saludables para toda la comunidad con recetas económicas, rutinas, bienestar mental, seguimiento de agua y retos para apoyar una vida más activa y equilibrada.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Hábitos con Rumbo: una guía comunitaria, práctica y accesible para cuidar la salud y el bienestar en línea con el ODS 3."
+    />
+    <meta name="theme-color" content="#173d32" />
+    <title>Hábitos con Rumbo | ODS 3: Salud y bienestar</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="imagenes/logo.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+    <div class="barra-accesibilidad" aria-label="Opciones de accesibilidad">
+      <div class="contenedor barra-interior">
+        <span>Bienestar para todas las edades</span>
+        <div>
+          <button
+            class="control-texto"
+            id="texto-menor"
+            type="button"
+            aria-label="Reducir tamaño del texto"
+          >
+            A−
+          </button>
+          <button
+            class="control-texto"
+            id="texto-mayor"
+            type="button"
+            aria-label="Aumentar tamaño del texto"
+          >
+            A+
+          </button>
+          <button class="control-contraste" id="contraste" type="button" aria-pressed="false">
+            Alto contraste
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <header class="cabecera" id="cabecera">
+      <div class="contenedor cabecera-interior">
+        <a class="marca" href="#inicio" aria-label="Hábitos con Rumbo, ir al inicio">
+          <img src="imagenes/logo.svg" alt="" width="46" height="46" />
+          <span>Hábitos con Rumbo<small>Tu bienestar, tu camino</small></span>
+        </a>
+        <button
+          class="menu-boton"
+          id="menu-boton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          <span class="menu-icono" aria-hidden="true"></span><span>Menú</span>
+        </button>
+        <nav class="menu" id="menu-principal" aria-label="Navegación principal">
+          <a href="#ods">Conoce el ODS 3</a>
+          <a href="#recursos">Cuídate</a>
+          <a href="#herramientas">Mis hábitos</a>
+          <a href="#aprende">Aprende</a>
+          <a href="#impacto">Impacto</a>
+          <a class="nav-destacado" href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+        <div
+          class="hero-fondo"
+          role="img"
+          aria-label="Familia y personas de diferentes edades caminando juntas en un parque"
+        ></div>
+        <div class="contenedor hero-contenido">
+          <span class="etiqueta clara">Proyecto académico · ODS 3</span>
+          <h1 id="hero-titulo">Tu bienestar se construye <em>un paso a la vez.</em></h1>
+          <p>
+            Ideas sencillas y herramientas gratuitas para que jóvenes, adultos, familias y personas
+            mayores cuiden su bienestar cada día.
+          </p>
+          <div class="grupo-botones">
+            <a class="boton boton-claro" href="#herramientas"
+              >Comenzar hoy <span aria-hidden="true">→</span></a
+            >
+            <a class="boton boton-enlace" href="#ods">Conocer el ODS 3</a>
+          </div>
+          <ul class="hero-garantias" aria-label="Características de la plataforma">
+            <li><span aria-hidden="true">✓</span> Sin cuentas</li>
+            <li><span aria-hidden="true">✓</span> Datos en tu dispositivo</li>
+            <li><span aria-hidden="true">✓</span> Para todas las edades</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="accesos" aria-label="Accesos rápidos">
+        <div class="contenedor accesos-grid">
+          <a href="#alimentacion"
+            ><span class="acceso-icono" aria-hidden="true">01</span
+            ><span><strong>Come mejor</strong><small>Recetas accesibles</small></span></a
+          >
+          <a href="#movimiento"
+            ><span class="acceso-icono" aria-hidden="true">02</span
+            ><span><strong>Actívate</strong><small>Rutinas por edad</small></span></a
+          >
+          <a href="#respiracion"
+            ><span class="acceso-icono" aria-hidden="true">03</span
+            ><span><strong>Haz una pausa</strong><small>Respiración guiada</small></span></a
+          >
+          <a href="#retos"
+            ><span class="acceso-icono" aria-hidden="true">04</span
+            ><span><strong>Suma constancia</strong><small>Retos y progreso</small></span></a
+          >
+        </div>
+      </nav>
+
+      <section class="seccion ods" id="ods" aria-labelledby="ods-titulo">
+        <div class="contenedor">
+          <div class="ods-cabecera">
+            <div class="ods-sello" aria-label="Objetivo de Desarrollo Sostenible 3">
+              <strong>3</strong><span>Salud y<br />bienestar</span>
+              <svg viewBox="0 0 120 36" aria-hidden="true">
+                <path
+                  d="M2 20h25l8-14 14 28 12-21 8 7h49"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="5"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <span class="etiqueta">Descripción del ODS 3</span>
+              <h2 id="ods-titulo">
+                Una vida saludable debe estar al alcance de toda la comunidad.
+              </h2>
+              <p class="texto-grande">
+                El ODS 3 de las Naciones Unidas busca garantizar una vida sana y promover el
+                bienestar para todas las personas, en todas las edades. Aquí lo llevamos a acciones
+                cotidianas, claras y posibles.
+              </p>
+              <a
+                class="enlace-flecha"
+                href="https://www.un.org/sustainabledevelopment/es/health/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver información oficial de Naciones Unidas <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </div>
+
+          <div class="problema-solucion">
+            <article class="bloque-problema">
+              <span class="numero-seccion">01 · Problemática identificada</span>
+              <h3>El ritmo diario puede alejarnos del autocuidado.</h3>
+              <p>
+                Muchas horas sentados, poco descanso, comidas apresuradas y estrés sostenido pueden
+                afectar cómo nos sentimos y desenvolvemos. No es una falla personal: el entorno y
+                nuestras rutinas también influyen.
+              </p>
+              <ul class="lista-check lista-alerta">
+                <li>Largos periodos sin movimiento</li>
+                <li>Horarios irregulares de sueño y alimentación</li>
+                <li>Poco tiempo para conectar y descansar</li>
+              </ul>
+            </article>
+            <article class="bloque-solucion">
+              <span class="numero-seccion">02 · Solución tecnológica propuesta</span>
+              <h3>Una guía digital que acompaña, sin juzgar.</h3>
+              <p>
+                Hábitos con Rumbo reúne orientación general, actividades breves y un registro
+                privado para ayudarte a observar tus hábitos y elegir pequeños cambios sostenibles.
+              </p>
+              <ul class="lista-check">
+                <li>Contenido sencillo y adaptable</li>
+                <li>Progreso guardado en este navegador</li>
+                <li>Sin registros, publicidad ni datos en la nube</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion recursos" id="recursos" aria-labelledby="recursos-titulo">
+        <div class="contenedor">
+          <div class="encabezado-seccion">
+            <div>
+              <span class="etiqueta">Bienestar en lo cotidiano</span>
+              <h2 id="recursos-titulo">Opciones reales para cuidarte.</h2>
+            </div>
+            <p>
+              No necesitas hacerlo todo de una vez. Explora una idea y adáptala a tu contexto,
+              tiempo y posibilidades.
+            </p>
+          </div>
+
+          <article class="recurso-destacado" id="alimentacion">
+            <div class="recurso-imagen">
+              <img
+                src="imagenes/alimentacion.jpg"
+                alt="Plato colorido con alimentos frescos y variados"
+                loading="lazy"
+              />
+            </div>
+            <div class="recurso-contenido">
+              <span class="etiqueta">Alimentación saludable</span>
+              <h3>Comer variado también puede ser económico.</h3>
+              <p>
+                Prioriza alimentos locales, combina distintos grupos y aprovecha lo que ya tienes.
+                Una alimentación saludable no tiene que ser perfecta ni costosa.
+              </p>
+              <div class="recetas" aria-label="Recetas económicas">
+                <details open>
+                  <summary>
+                    Menestra de lenteja con ensalada <span>30 min · 4 porciones</span>
+                  </summary>
+                  <p>
+                    <b>Necesitas:</b> lenteja, arroz, tomate, cebolla, zanahoria y limón. Cocina la
+                    lenteja con un refrito sencillo, acompaña con una porción de arroz y ensalada
+                    fresca. Si ya tienes lenteja cocida, reduces tiempo y consumo de gas.
+                  </p>
+                </details>
+                <details>
+                  <summary>Sopa de quinua y verduras <span>30 min · 4 porciones</span></summary>
+                  <p>
+                    <b>Necesitas:</b> quinua lavada, papa, zanahoria, cebolla y las verduras
+                    disponibles. Cocina todo en agua hasta que la quinua y la papa estén suaves;
+                    sazona con hierbas en lugar de cubos concentrados.
+                  </p>
+                </details>
+                <details>
+                  <summary>
+                    Verde asado con huevo y tomate <span>20 min · 2 porciones</span>
+                  </summary>
+                  <p>
+                    <b>Necesitas:</b> un plátano verde, dos huevos, tomate y cebolla. Asa o cocina
+                    el verde, acompáñalo con huevo preparado con poco aceite y una ensalada de
+                    tomate y cebolla.
+                  </p>
+                </details>
+                <details>
+                  <summary>Avena con banano <span>10 min · 2 porciones</span></summary>
+                  <p>
+                    <b>Necesitas:</b> avena, agua o leche, banano y canela. Cocina la avena, añade
+                    el banano al servir y evita agregar azúcar si la fruta ya aporta suficiente
+                    dulzor.
+                  </p>
+                </details>
+              </div>
+              <p class="nota">
+                Ajusta ingredientes según alergias, necesidades personales y disponibilidad local.
+              </p>
+            </div>
+          </article>
+
+          <article class="movimiento" id="movimiento">
+            <div class="movimiento-texto">
+              <span class="etiqueta">Actividad física</span>
+              <h3>Muévete a tu manera y a tu ritmo.</h3>
+              <p>
+                Elige tu grupo de edad para ver una rutina suave de 8 minutos. Puedes hacer menos
+                repeticiones, descansar o detenerte si algo te incomoda.
+              </p>
+              <div class="selector-edad" role="group" aria-label="Selecciona un grupo de edad">
+                <button class="edad activo" type="button" data-edad="jovenes" aria-pressed="true">
+                  Jóvenes
+                </button>
+                <button class="edad" type="button" data-edad="adultos" aria-pressed="false">
+                  Adultos
+                </button>
+                <button class="edad" type="button" data-edad="ninos" aria-pressed="false">
+                  Niños
+                </button>
+                <button class="edad" type="button" data-edad="mayores" aria-pressed="false">
+                  Adultos mayores
+                </button>
+              </div>
+              <div id="rutina" class="rutina" aria-live="polite"></div>
+              <p class="nota">
+                Si tienes una lesión, condición de salud o dudas sobre qué actividad es adecuada,
+                consulta a un profesional.
+              </p>
+            </div>
+            <img
+              src="imagenes/actividad-inclusiva.jpg"
+              alt="Niña, jóvenes, adultos y una persona mayor realizando estiramientos al aire libre"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </article>
+          <div class="recomendaciones-edad" aria-labelledby="recomendaciones-edad-titulo">
+            <div class="recomendaciones-intro">
+              <span class="etiqueta">Bienestar en cada etapa</span>
+              <h3 id="recomendaciones-edad-titulo">
+                Una recomendación útil debe adaptarse a quien la recibe.
+              </h3>
+            </div>
+            <article>
+              <span>Niños</span>
+              <p>
+                Combina juego activo, comidas familiares variadas y horarios tranquilos para
+                descansar. El acompañamiento de una persona adulta es esencial.
+              </p>
+            </article>
+            <article>
+              <span>Jóvenes</span>
+              <p>
+                Alterna estudio o trabajo con movimiento, cuida tus horas de descanso y conversa con
+                alguien de confianza cuando necesites apoyo.
+              </p>
+            </article>
+            <article>
+              <span>Adultos</span>
+              <p>
+                Integra pausas posibles en tu rutina, planifica comidas sencillas y reserva momentos
+                de recuperación sin buscar perfección.
+              </p>
+            </article>
+            <article>
+              <span>Adultos mayores</span>
+              <p>
+                Prioriza movimiento cómodo y seguro, vínculos sociales y controles indicados por
+                profesionales, respetando siempre tu propio ritmo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion mente" id="respiracion" aria-labelledby="respirar-titulo">
+        <div class="contenedor mente-grid">
+          <div class="mente-intro">
+            <span class="etiqueta clara">Tu momento de bienestar</span>
+            <h2 id="respirar-titulo">Respira, relaja y devuelve movimiento a tu cuerpo.</h2>
+            <p>
+              Elige una práctica guiada de un minuto. Realízala sin forzar, a tu propio ritmo, y
+              detente si sientes dolor, mareo o incomodidad.
+            </p>
+            <div class="apoyo">
+              <strong>Recuerda</strong>
+              <p>
+                Pedir apoyo es una forma de cuidarte. Si atraviesas una crisis o te sientes en
+                peligro, contacta a los servicios de emergencia de tu localidad o a una persona de
+                confianza.
+              </p>
+            </div>
+          </div>
+          <div class="respirador">
+            <div
+              class="bienestar-selector"
+              role="group"
+              aria-label="Elige un ejercicio de bienestar"
+            >
+              <button
+                class="bienestar-opcion activo"
+                type="button"
+                data-bienestar="respiracion"
+                aria-pressed="true"
+              >
+                Respiración
+              </button>
+              <button
+                class="bienestar-opcion"
+                type="button"
+                data-bienestar="relajacion"
+                aria-pressed="false"
+              >
+                Relajación
+              </button>
+              <button
+                class="bienestar-opcion"
+                type="button"
+                data-bienestar="estiramiento"
+                aria-pressed="false"
+              >
+                Estiramientos
+              </button>
+            </div>
+            <div class="circulo-respiracion" id="circulo-respiracion">
+              <span id="fase-respiracion">En calma</span>
+              <small id="cuenta-respiracion">1:00</small>
+            </div>
+            <button class="boton boton-lima" id="iniciar-respiracion" type="button">
+              Iniciar ejercicio
+            </button>
+            <p id="estado-respiracion" class="estado-interactivo" aria-live="polite">
+              Inhala y exhala con suavidad, sin contener el aire.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion herramientas" id="herramientas" aria-labelledby="herramientas-titulo">
+        <div class="contenedor">
+          <div class="encabezado-seccion">
+            <div>
+              <span class="etiqueta">Prototipo interactivo</span>
+              <h2 id="herramientas-titulo">Construye constancia, no perfección.</h2>
+            </div>
+            <p>
+              Marca lo que realizaste hoy. Todo se almacena únicamente en este navegador y puedes
+              eliminarlo cuando quieras.
+            </p>
+          </div>
+
+          <div class="panel-hoy">
+            <div class="fecha-hoy"><span>Hoy</span><strong id="fecha-actual"></strong></div>
+            <div class="progreso-hoy">
+              <span id="resumen-hoy">0 de 6 acciones</span>
+              <div
+                class="barra"
+                role="progressbar"
+                aria-label="Progreso de hábitos de hoy"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+              >
+                <span id="barra-hoy"></span>
+              </div>
+            </div>
+          </div>
+          <div class="semana-habitos" aria-labelledby="semana-habitos-titulo">
+            <div>
+              <span class="micro">Últimos 7 días</span>
+              <strong id="semana-habitos-titulo">Tu progreso semanal</strong>
+            </div>
+            <div class="semana-barras" id="semana-barras"></div>
+            <p id="resumen-semana">Aún no hay acciones registradas esta semana.</p>
+          </div>
+
+          <div class="habitos-grid">
+            <article class="tarjeta-habito agua-card">
+              <div class="habito-icono" aria-hidden="true">H₂O</div>
+              <div>
+                <span class="micro">Hidratación</span>
+                <h3>Vasos de agua</h3>
+                <p>Registra lo que realmente bebiste, sin metas rígidas.</p>
+              </div>
+              <div class="contador-agua">
+                <button id="restar-agua" type="button" aria-label="Restar un vaso">−</button>
+                <output id="vasos-agua" aria-label="Vasos registrados">0</output>
+                <button id="sumar-agua" type="button" aria-label="Sumar un vaso">+</button>
+              </div>
+            </article>
+            <article class="tarjeta-habito">
+              <div class="habito-icono" aria-hidden="true">01</div>
+              <div>
+                <span class="micro">Alimentación</span>
+                <h3>Comí con variedad</h3>
+                <p>Incluí alimentos de distintos grupos o colores.</p>
+              </div>
+              <label class="interruptor"
+                ><input type="checkbox" data-habito="alimentacion" /><span
+                  >Marcar como realizado</span
+                ></label
+              >
+            </article>
+            <article class="tarjeta-habito">
+              <div class="habito-icono" aria-hidden="true">02</div>
+              <div>
+                <span class="micro">Movimiento</span>
+                <h3>Moví mi cuerpo</h3>
+                <p>Caminé, estiré, bailé o hice otra actividad.</p>
+              </div>
+              <label class="interruptor"
+                ><input type="checkbox" data-habito="movimiento" /><span
+                  >Marcar como realizado</span
+                ></label
+              >
+            </article>
+            <article class="tarjeta-habito">
+              <div class="habito-icono" aria-hidden="true">03</div>
+              <div>
+                <span class="micro">Descanso</span>
+                <h3>Cuidé mi descanso</h3>
+                <p>Preparé un momento tranquilo para dormir.</p>
+              </div>
+              <label class="interruptor"
+                ><input type="checkbox" data-habito="descanso" /><span
+                  >Marcar como realizado</span
+                ></label
+              >
+            </article>
+            <article class="tarjeta-habito">
+              <div class="habito-icono" aria-hidden="true">04</div>
+              <div>
+                <span class="micro">Mente</span>
+                <h3>Hice una pausa</h3>
+                <p>Respiré, descansé o conecté con alguien.</p>
+              </div>
+              <label class="interruptor"
+                ><input type="checkbox" data-habito="pausa" /><span
+                  >Marcar como realizado</span
+                ></label
+              >
+            </article>
+            <article class="tarjeta-habito">
+              <div class="habito-icono" aria-hidden="true">05</div>
+              <div>
+                <span class="micro">Prevención</span>
+                <h3>Me cuidé de forma consciente</h3>
+                <p>Higiene, protección solar o medicación indicada.</p>
+              </div>
+              <label class="interruptor"
+                ><input type="checkbox" data-habito="prevencion" /><span
+                  >Marcar como realizado</span
+                ></label
+              >
+            </article>
+          </div>
+          <p class="confirmacion" id="aviso-habitos" aria-live="polite"></p>
+
+          <div class="retos" id="retos">
+            <div class="retos-cabecera">
+              <div>
+                <span class="etiqueta clara">Pequeños retos, grandes avances</span>
+                <h3>Retos para esta semana</h3>
+              </div>
+              <div class="racha">
+                <strong id="racha-numero">0</strong><span>días con<br />actividad</span>
+              </div>
+            </div>
+            <div class="retos-lista">
+              <article>
+                <div>
+                  <span>Reto diario</span>
+                  <h4>Haz una pausa activa de 5 minutos</h4>
+                  <p>Levántate, mueve hombros y camina un poco.</p>
+                </div>
+                <button type="button" class="completar-reto" data-reto="diario">Completar</button>
+              </article>
+              <article>
+                <div>
+                  <span>Reto semanal</span>
+                  <h4>Registra hábitos durante 5 días</h4>
+                  <p id="texto-reto-semanal">0 de 5 días con al menos una acción</p>
+                  <div
+                    class="barra barra-clara"
+                    role="progressbar"
+                    aria-label="Progreso del reto semanal"
+                    aria-valuemin="0"
+                    aria-valuemax="5"
+                    aria-valuenow="0"
+                  >
+                    <span id="barra-semanal"></span>
+                  </div>
+                </div>
+                <strong class="reto-cifra" id="cifra-semanal">0%</strong>
+              </article>
+            </div>
+          </div>
+
+          <div class="datos-control">
+            <p><strong>Privacidad primero.</strong> Tus datos no salen de este dispositivo.</p>
+            <button class="boton-texto" id="borrar-datos" type="button">Borrar mi progreso</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion aprende" id="aprende" aria-labelledby="aprende-titulo">
+        <div class="contenedor">
+          <div class="encabezado-seccion compacto">
+            <div>
+              <span class="etiqueta">Información para cuidarte</span>
+              <h2 id="aprende-titulo">Aprender también es prevención.</h2>
+            </div>
+            <p>
+              Recomendaciones generales de fuentes reconocidas. No sustituyen una evaluación
+              profesional.
+            </p>
+          </div>
+          <div class="aprende-grid">
+            <article class="tarjeta-info sueno">
+              <img
+                src="imagenes/descanso.jpg"
+                alt="Persona descansando en un ambiente tranquilo"
+                loading="lazy"
+              />
+              <div>
+                <span class="micro">Sueño y descanso</span>
+                <h3>Prepara el descanso desde antes.</h3>
+                <ul>
+                  <li>Mantén horarios parecidos cuando sea posible.</li>
+                  <li>Reduce luces intensas y pantallas antes de dormir.</li>
+                  <li>Procura un espacio oscuro, tranquilo y cómodo.</li>
+                  <li>Evita comidas muy abundantes justo antes de acostarte.</li>
+                </ul>
+              </div>
+            </article>
+            <article class="tarjeta-info prevencion">
+              <div class="prevencion-cabecera">
+                <span class="micro">Prevención y cuidado</span>
+                <h3>Acciones sencillas que protegen.</h3>
+              </div>
+              <div class="prevencion-lista">
+                <div>
+                  <b>01</b
+                  ><span
+                    ><strong>Controles preventivos</strong
+                    ><small
+                      >Sigue los controles y vacunas recomendados por profesionales y autoridades de
+                      tu localidad.</small
+                    ></span
+                  >
+                </div>
+                <div>
+                  <b>02</b
+                  ><span
+                    ><strong>Higiene cotidiana</strong
+                    ><small>Lava tus manos en momentos clave y cubre tos y estornudos.</small></span
+                  >
+                </div>
+                <div>
+                  <b>03</b
+                  ><span
+                    ><strong>Uso responsable</strong
+                    ><small
+                      >No te automediques. Utiliza medicamentos solo con orientación
+                      profesional.</small
+                    ></span
+                  >
+                </div>
+                <div>
+                  <b>04</b
+                  ><span
+                    ><strong>Atención oportuna</strong
+                    ><small
+                      >Ante síntomas intensos, persistentes o una emergencia, busca atención
+                      sanitaria.</small
+                    ></span
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <section class="cuestionario" id="cuestionario" aria-labelledby="quiz-titulo">
+            <div class="quiz-intro">
+              <span class="etiqueta">Cuestionario interactivo</span>
+              <h3 id="quiz-titulo">¿Qué tan presentes están tus hábitos?</h3>
+              <p>
+                Responde cinco preguntas para recibir una reflexión general. No recopila datos ni
+                realiza diagnósticos médicos.
+              </p>
+              <div class="quiz-pasos">
+                <span id="quiz-paso">Pregunta 1 de 5</span>
+                <div class="barra"><span id="quiz-barra"></span></div>
+              </div>
+            </div>
+            <div class="quiz-panel" id="quiz-panel" aria-live="polite"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="seccion impacto" id="impacto" aria-labelledby="impacto-titulo">
+        <div class="contenedor impacto-grid">
+          <div>
+            <span class="etiqueta clara">Impacto social</span>
+            <h2 id="impacto-titulo">Una comunidad que se cuida puede avanzar más lejos.</h2>
+            <p>
+              El proyecto convierte información general de bienestar en acciones cotidianas que
+              pueden compartirse en hogares, aulas, espacios laborales y organizaciones barriales.
+              Al funcionar sin cuentas ni pagos, facilita el acceso desde distintos dispositivos y
+              respeta la privacidad de cada persona.
+            </p>
+          </div>
+          <div class="impacto-datos">
+            <article>
+              <strong>01</strong>
+              <h3>Acceso abierto</h3>
+              <p>
+                Acerca orientación clara y gratuita a personas con diferentes edades, experiencias y
+                niveles de familiaridad digital.
+              </p>
+            </article>
+            <article>
+              <strong>02</strong>
+              <h3>Autonomía</h3>
+              <p>
+                Permite observar avances en el propio dispositivo, sin exponer datos personales ni
+                comparar resultados.
+              </p>
+            </article>
+            <article>
+              <strong>03</strong>
+              <h3>Comunidad</h3>
+              <p>
+                Propone actividades que familias, cuidadores, docentes y grupos comunitarios pueden
+                realizar y conversar juntos.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion contacto" id="contacto" aria-labelledby="contacto-titulo">
+        <div class="contenedor contacto-grid">
+          <div class="contacto-texto">
+            <span class="etiqueta">Sección de contacto</span>
+            <h2 id="contacto-titulo">Tu experiencia puede mejorar este proyecto.</h2>
+            <p>
+              ¿Tienes una idea, comentario o propuesta para llevar Hábitos con Rumbo a tu comunidad?
+              Prepara tu mensaje aquí para copiarlo y compartirlo con el equipo académico por su
+              canal institucional.
+            </p>
+            <div class="contacto-nota">
+              <strong>Importante</strong>
+              <p>No incluyas información médica, contraseñas ni otros datos sensibles.</p>
+            </div>
+          </div>
+          <form class="formulario" id="form-contacto">
+            <label for="nombre">Nombre o alias</label
+            ><input
+              id="nombre"
+              name="nombre"
+              type="text"
+              maxlength="60"
+              autocomplete="name"
+              required
+            />
+            <label for="tema">Tema</label
+            ><select id="tema" name="tema" required>
+              <option value="">Selecciona una opción</option>
+              <option>Sugerencia para la plataforma</option>
+              <option>Propuesta comunitaria</option>
+              <option>Comentario académico</option>
+              <option>Accesibilidad</option>
+            </select>
+            <label for="mensaje">Mensaje</label
+            ><textarea id="mensaje" name="mensaje" rows="4" maxlength="600" required></textarea>
+            <button class="boton" type="submit">Copiar mensaje preparado</button>
+            <p class="form-estado" id="form-estado" aria-live="polite">
+              El formulario no envía ni almacena información.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="contenedor footer-grid">
+        <div class="footer-marca">
+          <img src="imagenes/logo.svg" alt="" width="52" height="52" />
+          <div><strong>Hábitos con Rumbo</strong><span>ODS 3 · Salud y bienestar</span></div>
+        </div>
+        <div>
+          <strong>Proyecto académico</strong>
+          <p>Instituto Superior Tecnológico Sudamericano<br />Cuenca, Ecuador</p>
+        </div>
+        <div>
+          <strong>Enlaces</strong><a href="#inicio">Volver al inicio</a
+          ><a href="creditos.html">Créditos de imágenes</a
+          ><a
+            href="https://www.un.org/sustainabledevelopment/es/health/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Naciones Unidas</a
+          >
+        </div>
+      </div>
+      <div class="contenedor footer-final">
+        <span>© 2026 Hábitos con Rumbo</span
+        ><span>Contenido educativo. No sustituye atención médica o psicológica.</span>
+      </div>
+    </footer>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
